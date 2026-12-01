@@ -1,0 +1,10 @@
+{
+  "name": "token-saver",
+  "version": "1.0.0",
+  "description": "Keeps Claude Code's token use down on long or agent-heavy work without lowering quality: short helper runs with hand-offs, fresh agents for fixes, search instead of reading whole files, smaller screenshots, lean agent types, shared code, and a report of where a project's tokens went.",
+  "author": { "name": "No Standards", "url": "https://www.nostandards.com.au" },
+  "homepage": "https://github.com/nostandards/token-saver-skill",
+  "repository": "https://github.com/nostandards/token-saver-skill",
+  "license": "MIT",
+  "keywords": ["tokens", "cost", "context", "subagents", "agents", "efficiency"]
+}

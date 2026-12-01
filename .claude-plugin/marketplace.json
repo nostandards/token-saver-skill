@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "token-saver-skill",
+  "description": "The Token Saver Skill for Claude Code, by No Standards.",
+  "owner": { "name": "No Standards", "url": "https://www.nostandards.com.au" },
+  "plugins": [
+    {
+      "name": "token-saver",
+      "source": "./plugins/token-saver",
+      "description": "Keeps Claude Code's token use down on long or agent-heavy work without lowering quality, with a report of where a project's tokens went."
+    }
+  ]
+}
