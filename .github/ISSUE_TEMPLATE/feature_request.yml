@@ -1,0 +1,30 @@
+name: Suggestion
+description: Suggest a new rule, a change to a rule, or an improvement to the report
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Where did you see tokens get wasted, or the skill get in the way? Real numbers help, for example from the token report.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you change?
+      description: A new rule, a different default, or a new section in the report. Say how it keeps the same checks and the same result.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything else you considered?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues and didn't find this one.
+          required: true
