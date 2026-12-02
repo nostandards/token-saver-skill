@@ -1,14 +1,8 @@
-## What this changes
+## What does this change, and which issue does it close?
 
-<!-- One or two sentences. Link the issue if there is one, for example: Fixes #123 -->
+## Why is it needed, and what measurement backs it?
 
-## Why
-
-<!-- The problem it solves. If it changes a rule or the report, include a measurement from a real project if you have one. -->
-
-## How you checked it
-
-<!-- For a rule or a template: how you know the work still comes out the same. For the report script: the command you ran and what it showed. -->
+## How did you check that the work still comes out the same?
 
 ## Checklist
 

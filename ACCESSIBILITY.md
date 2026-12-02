@@ -4,7 +4,7 @@ We want everyone to be able to read, use and contribute to Token Saver, includin
 
 ## What this project is
 
-Token Saver is documentation (Markdown), two agent templates and a command-line report. It has no web app or graphical interface of its own, so accessibility here means how readable the docs are and how usable the report's output is.
+Token Saver is documentation (Markdown), two agents and a command-line report. It has no web app or graphical interface of its own, so accessibility here means how readable the docs are and how usable the report's output is.
 
 ## Our commitments
 

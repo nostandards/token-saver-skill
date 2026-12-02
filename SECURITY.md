@@ -2,7 +2,7 @@
 
 ## What this repo contains
 
-Token Saver is a Claude Code plugin made of Markdown files (a skill, its rules and two agent templates) and one Node script, `token-report.mjs`. The script reads Claude Code's local transcript files and prints a report. It doesn't use the network, run other programs or write files.
+Token Saver is a Claude Code plugin made of Markdown files (a skill, its rules and two agents) and one Node script, `token-report.mjs`. The script reads Claude Code's local transcript files and prints a report. It doesn't use the network, run other programs or write files.
 
 Because the skill is instructions that Claude follows, a security problem here can also be wording that leads Claude to do something unsafe, such as skipping a check or running a command the user didn't expect.
 

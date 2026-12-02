@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in the skill, the templates or the report script isn't working as described
+description: Something in the skill, the agents or the report script isn't working as described
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -13,7 +13,7 @@ body:
       label: Where is the problem?
       options:
         - The skill or its rules (SKILL.md, RULES.md)
-        - The agent templates (builder.md, fixer.md)
+        - The agents (builder.md, fixer.md)
         - The report script (token-report.mjs)
         - The README or other docs
         - Installing the plugin
@@ -31,10 +31,7 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: The exact command you ran, or what you asked Claude to do.
-      placeholder: |
-        1. ...
-        2. ...
+      description: The exact command you ran, or what you asked Claude to do, in order.
     validations:
       required: true
   - type: input

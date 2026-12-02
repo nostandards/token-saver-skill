@@ -16,7 +16,7 @@ So the cost of anything = its size × the steps that carry it. Every rule here s
    Done when every phase has an owner, a stopping point and a note path.
 
 2. **Brief helpers short.**
-   - Standing rules live in the agent type (copy and fill in `templates/builder.md` and `templates/fixer.md`), with only the tools it needs.
+   - Standing rules live in the agent type (copy `agents/builder.md` and `agents/fixer.md` into the project's `.claude/agents/`), with only the tools it needs.
    - The brief holds only what is specific to this phase: the goal, the files, the facts, and what done looks like.
    - Run each helper at the lowest effort that keeps the quality; if its work falls short, the redo goes to a fresh agent one level higher.
 

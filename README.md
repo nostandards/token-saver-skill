@@ -48,9 +48,9 @@ Restart Claude Code. To update, copy the folder again.
 
 </details>
 
-### 2. Copy the agent templates (optional)
+### 2. Add the two agents (optional)
 
-Copy [`templates/builder.md`](./plugins/token-saver/skills/token-saver/templates/builder.md) and [`templates/fixer.md`](./plugins/token-saver/skills/token-saver/templates/fixer.md) into your project's `.claude/agents/`, and fill in the `<...>` parts with your project's rules. They hold the standing rules once, so every brief Claude writes can be short.
+Copy [`agents/builder.md`](./plugins/token-saver/skills/token-saver/agents/builder.md) and [`agents/fixer.md`](./plugins/token-saver/skills/token-saver/agents/fixer.md) into your project's `.claude/agents/`. They work as they are. They hold the standing rules once, so every brief Claude writes can be short. To tighten them, add your project's own rules, such as its test command or the files that belong to the main session.
 
 ### 3. That's it.
 
@@ -80,7 +80,7 @@ The cost of anything in a conversation is its size × the steps that carry it. E
 
 **The Problem**: the fix reopened a helper whose conversation was already 650k tokens long. Every step of the fix re-read the whole of it.
 
-**The Fix**: send every fix to a fresh, small agent with the exact change, the files and the check that proves it. Only reopen an earlier agent while its conversation is under about 200k tokens. This is [rule 2](./plugins/token-saver/skills/token-saver/RULES.md#2-fresh-small-agents-for-fixes), and the [`fixer`](./plugins/token-saver/skills/token-saver/templates/fixer.md) template is built for it.
+**The Fix**: send every fix to a fresh, small agent with the exact change, the files and the check that proves it. Only reopen an earlier agent while its conversation is under about 200k tokens. This is [rule 2](./plugins/token-saver/skills/token-saver/RULES.md#2-fresh-small-agents-for-fixes), and the [`fixer`](./plugins/token-saver/skills/token-saver/agents/fixer.md) agent is built for it.
 
 ### #3: Reading Everything, Just In Case
 
@@ -110,7 +110,7 @@ The cost of anything in a conversation is its size × the steps that carry it. E
 
 **The Problem**: every step starts by re-reading the instructions and every tool definition, whether the agent uses those tools or not. Rules repeated in every brief are paid on every step too.
 
-**The Fix**: give each agent type only the tools it needs, and put the standing rules in the type instead of every brief. This is [rule 6](./plugins/token-saver/skills/token-saver/RULES.md#6-lean-agent-types), and both templates are set up this way.
+**The Fix**: give each agent type only the tools it needs, and put the standing rules in the type instead of every brief. This is [rule 6](./plugins/token-saver/skills/token-saver/RULES.md#6-lean-agent-types), and both agents are set up this way.
 
 ### #6: Thinking Hard About Easy Things
 
@@ -183,10 +183,10 @@ How it counts:
 
 - **[RULES.md](./plugins/token-saver/skills/token-saver/RULES.md)**: the seven rules, each with its default, the numbers behind it, how to apply it, and how it keeps quality.
 
-**The templates** (copy into `.claude/agents/`)
+**The agents** (copy into `.claude/agents/`)
 
-- **[builder](./plugins/token-saver/skills/token-saver/templates/builder.md)**: builds one phase from a short brief, stops at about 80 steps and writes a hand-off note.
-- **[fixer](./plugins/token-saver/skills/token-saver/templates/fixer.md)**: makes one targeted fix after review and re-runs the check that covers it.
+- **[builder](./plugins/token-saver/skills/token-saver/agents/builder.md)**: builds one phase from a short brief, stops at about 80 steps and writes a hand-off note.
+- **[fixer](./plugins/token-saver/skills/token-saver/agents/fixer.md)**: makes one targeted fix after review and re-runs the check that covers it.
 
 **The script**
 
