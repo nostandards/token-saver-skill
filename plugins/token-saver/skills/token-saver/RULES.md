@@ -70,7 +70,7 @@ Each rule lowers what is carried (its size) or how long it is carried (the steps
 
 **Why:** every step starts with the instructions and tool definitions. A general-purpose helper in the measured build started about 86k tokens in before doing anything. A dedicated type with only file and shell tools started at 9k. Rules repeated in every brief are also paid on every step.
 
-**How:** copy `templates/builder.md` and `templates/fixer.md` into the project's `.claude/agents/`, list only the tools each needs, and move the rules every brief repeats (stack, which files are theirs, screenshot size, step cap, hand-off) into them. The brief then holds only what is specific.
+**How:** copy `agents/builder.md` and `agents/fixer.md` into the project's `.claude/agents/`. Each lists only the tools it needs and already holds the rules every brief repeats (which files are theirs, screenshot size, step cap, hand-off). Add the project's own standing rules, such as its stack or test command, so no brief has to repeat them. The brief then holds only what is specific.
 
 **Quality:** the rules are the same, stated once.
 
